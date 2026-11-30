@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Monograma Luana Teixeira">
+  <circle cx="32" cy="32" r="30" stroke="#5e3a4e" stroke-width="1.1"/>
+  <path d="M25 19v22.5c0 2.6 1.9 4.5 4.7 4.5" stroke="#241c20" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M25 31h11.5" stroke="#241c20" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M42 19v27" stroke="#5e3a4e" stroke-width="2"/>
+  <path d="M37.5 23.5h9" stroke="#5e3a4e" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

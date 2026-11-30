@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Monograma Franco Moreira">
+  <path d="M13 9h38v46H13z" stroke="#46523a" stroke-width="1.2"/>
+  <path d="M21 21h15M21 31h12M21 41h15" stroke="#1e211b" stroke-width="2.8" stroke-linecap="square"/>
+  <path d="M40 43V21l7 10 7-10v22" stroke="#46523a" stroke-width="1.8" stroke-linejoin="miter"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Marca IOAP">
+  <rect x="2.5" y="2.5" width="59" height="59" rx="10" stroke="#2c3a63" stroke-width="1.2"/>
+  <path d="M16 44V30M26 44V24M36 44V33M46 44V20" stroke="#141a21" stroke-width="3.4" stroke-linecap="square"/>
+  <circle cx="46" cy="15" r="3" fill="#c7b394"/>
+</svg>
